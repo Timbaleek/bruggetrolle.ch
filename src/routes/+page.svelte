@@ -4,7 +4,7 @@
     import IbfddCast2 from "$lib/assets/title/IbfddCast2.jpg";
     import KvUCast from "$lib/assets/title/KvUCast.jpg";
     // @ts-ignore - vite-imagetools handles this query import at build time.
-    import heroPhoto from "$lib/assets/title/KvUCast.jpg?w=1600&format=webp";
+    import heroPhoto from "$lib/assets/title/bruggetrolle2026tshirts.jpg?w=1600&format=webp";
 
     import Kvu_plakat from "$lib/assets/current/KeinerVonUns_Plakat18.jpg";
     import Einladung1 from "$lib/assets/title/einladungsflyerNeuKlein.jpg";

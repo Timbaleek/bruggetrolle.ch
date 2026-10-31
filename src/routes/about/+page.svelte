@@ -9,6 +9,7 @@
     import melaniePB from "$lib/assets/about/melaniePB2.jpg";
     import miriamPB from "$lib/assets/about/miriamPB.jpg";
     import murielPB from "$lib/assets/about/murielPB.jpg";
+    import mischaPB from "$lib/assets/about/mischaPB.jpg";
     import vanessaPB from "$lib/assets/about/vanessaPB.jpg";
     import timPB from "$lib/assets/about/timPB.jpg";
     import jessicaPB from "$lib/assets/about/jessicaPB2.jpg";
@@ -108,6 +109,10 @@
         {
             title: "Miriam Widmer",
             image: miriamPB,
+        },
+        {
+            title: "Mischa Hartmann",
+            image: mischaPB,
         },
     ];
 </script>
