@@ -12,7 +12,7 @@
     import mischaPB from "$lib/assets/about/mischaPB.jpg";
     import vanessaPB from "$lib/assets/about/vanessaPB.jpg";
     import timPB from "$lib/assets/about/timPB.jpg";
-    import jessicaPB from "$lib/assets/about/jessicaPB2.jpg";
+    import jessicaPB from "$lib/assets/about/jessicaPB.jpg";
     import kallePB from "$lib/assets/about/kallePB.jpg";
     import jaraPB from "$lib/assets/about/jaraPB.jpg";
     import kevinPB from "$lib/assets/about/kevinPB.jpg";
