@@ -13,12 +13,24 @@
     import ArticleList from "../lib/ArticleList.svelte";
     import Ibfdd_plakat from "$lib/assets/highlights/Ibfdd_plakat.jpg";
     import Impro from "$lib/assets/title/impro.jpg";
+    import Impro2 from "$lib/assets/title/impro2.jpg";
     import BruggetrolleLabor from "$lib/assets/title/bruggetrolle_labor_logo_3.png";
     import IBB_Booster from "$lib/assets/title/ibb_1000.jpg";
     import gv2026 from "$lib/assets/title/gv2026.jpg";
     import SkalaPlakat from "$lib/assets/current/skalaPlakat.jpg";
 
     const items = [
+        {
+            title: "Neue Schnupperproben stehen an!",
+            subtitle:
+                "Am Freitag 13. November 2026 um 20:15 Uhr in der Turnhalle in Lauffohr (Brugg).",
+            date: "1. November 2026",
+            description:
+                "Hiermit laden wir Dich herzlich dazu ein, an unseren nächsten Schnupperproben teilzunehmen! Wenn du das erste Mal oder wieder auf der Bühne stehen möchtest, oder im Hintergrund an einer Produktion mitwirken willst, komm gerne zu unserer nächsten Schnupperprobe vorbei. Am Freitag 13. November 2026 um 20:15 Uhr in der Turnhalle in Lauffohr (Brugg) werden wir uns bei Improtheaterspielen kennenlernen. Bei Fragen oder zur Anmeldung kannst du uns gerne per E-Mail bei vorstand@bruggetrolle.ch melden. Wir freuen uns auf dich!",
+            image: Impro2,
+            buttonText: "Melde dich hier an!",
+            buttonHref: "https://www.bruggetrolle.ch/contact",
+        },
         {
             title: "Unsere aktuelle Produktion: Auf einer Skala von 1 bis 10",
             subtitle:
@@ -30,6 +42,7 @@
             buttonText: "Hier Tickets reservieren!",
             buttonHref:
                 "https://eventfrog.ch/de/p/gruppen/auf-einer-skala-von-1-bis-10-7502727715746787486.html",
+            featured: true,
         },
         {
             title: "Wir stellen vor: Bruggetrolle Labor",
