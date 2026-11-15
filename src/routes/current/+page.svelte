@@ -1,5 +1,5 @@
 <script lang="ts">
-    import skala_plakat from "$lib/assets/current/skalaPlakat.jpg";
+    import SkalaPlakat from "$lib/assets/highlights/skalaPlakat.jpg";
     import BaseWrapper from "$lib/BaseWrapper.svelte";
 </script>
 
@@ -20,7 +20,7 @@
             >
                 <figure class="image is-3by4">
                     <img
-                        src={skala_plakat}
+                        src={SkalaPlakat}
                         alt="Plakat von 'Auf einer Skala von 1 bis 10'"
                     />
                 </figure>

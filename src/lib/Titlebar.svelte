@@ -30,9 +30,10 @@
                 Aktuelle Produktion
             </a>
             <a class="navbar-item has-text-light" href="/about"> Über uns </a>
-            <a class="navbar-item has-text-light" href="/highlights">
-                Highlights
+            <a class="navbar-item has-text-light" href="/shows">
+                Aufführungen
             </a>
+            <a class="navbar-item has-text-light" href="/gallery"> Galerie </a>
             <a class="navbar-item has-text-light" href="/sponsors">
                 Gönner & Sponsoren
             </a>

@@ -1,25 +1,29 @@
-<script>
+<script lang="ts">
   import { onDestroy, tick } from 'svelte';
 
   // --- Props -----------------------------------------------------------
-  export let image;               // image src (import result or URL string)
-  export let alt = '';
+  export let image: string;       // full-size image src (import result or URL string)
+  export let thumbnail: string | undefined = undefined; // optional lightweight image used in page flow
+  export let alt: string = '';
+  export let loading: 'eager' | 'lazy' = 'eager';
+  $: thumbnailSrc = thumbnail ?? image;
   export let margin = 32;         // px gap kept around the image when zoomed
   export let duration = 240;      // ms, transition length ("fast" scale)
   export let easing = 'cubic-bezier(0.16, 1, 0.3, 1)'; // expo-out, snappy
 
   // --- State -------------------------------------------------------------
-  let thumbEl;        // the inline <img> that stays in normal document flow
-  let overlayImgEl;    // the cloned <img> inside the fixed overlay
+  let thumbEl: HTMLImageElement;        // the inline <img> that stays in normal document flow
+  let overlayImgEl: HTMLImageElement;    // the cloned <img> inside the fixed overlay
   let zoomed = false;  // overlay mounted?
   let closing = false; // currently animating back down?
   let bgActive = false; // controls the black backdrop fade
   let posStyle = '';   // inline top/left/width/height for overlayImgEl
+  let overlayImage = ''; // assigned only after the user asks to zoom
 
   // Moves the overlay to <body> so it always sits above the rest of the
   // page, even if an ancestor has a transform/filter that would otherwise
   // create its own containing block for position:fixed.
-  function portal(node) {
+  function portal(node: HTMLElement) {
     document.body.appendChild(node);
     return {
       destroy() {
@@ -28,7 +32,7 @@
     };
   }
 
-  function rectToStyle(r) {
+  function rectToStyle(r: Pick<DOMRect, 'top' | 'left' | 'width' | 'height'>) {
     return `top:${r.top}px;left:${r.left}px;width:${r.width}px;height:${r.height}px;`;
   }
 
@@ -61,6 +65,7 @@
     posStyle = rectToStyle(thumbEl.getBoundingClientRect());
     zoomed = true;
     closing = false;
+    overlayImage = image;
 
     // 2) Let Svelte mount the overlay image at that exact spot first...
     await tick();
@@ -85,7 +90,7 @@
     posStyle = rectToStyle(thumbEl.getBoundingClientRect());
   }
 
-  function onOverlayTransitionEnd(e) {
+  function onOverlayTransitionEnd(e: TransitionEvent) {
     if (e.target !== overlayImgEl || e.propertyName !== 'width') return;
     if (closing) {
       zoomed = false;
@@ -95,7 +100,7 @@
     }
   }
 
-  function onKeydown(e) {
+  function onKeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') close();
   }
 
@@ -116,8 +121,9 @@
 -->
 <img
   bind:this={thumbEl}
-  src={image}
+  src={thumbnailSrc}
   {alt}
+  {loading}
   class="zoomable-thumb"
   class:is-hidden-original={zoomed}
   on:click={open}
@@ -133,7 +139,7 @@
   >
     <img
       bind:this={overlayImgEl}
-      src={image}
+      src={overlayImage}
       {alt}
       class="zoom-overlay-image"
       style={posStyle}

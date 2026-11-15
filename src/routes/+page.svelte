@@ -17,16 +17,37 @@
     import BruggetrolleLabor from "$lib/assets/title/bruggetrolle_labor_logo_3.png";
     import IBB_Booster from "$lib/assets/title/ibb_1000.jpg";
     import gv2026 from "$lib/assets/title/gv2026.jpg";
-    import SkalaPlakat from "$lib/assets/current/skalaPlakat.jpg";
+    import SkalaPlakat from "$lib/assets/highlights/skalaPlakat.jpg";
+
+    import aesvebz_end from "$lib/assets/title/aesvebz_end.jpg";
+    import schnupperprobe2026 from "$lib/assets/title/schnupperprobe2026.jpg";
 
     const items = [
+        {
+            title: "Eine erfolgreiche Schnupperprobe!",
+            subtitle:
+                "Wir haben an der Schnupperprobe am Freitag drei neue Gesichter kennengelernt.",
+            date: "14. November 2026",
+            description:
+                "Wir durften an der Schnupperprobe drei neue Schauspielerinnen kennenlernen, haben uns bei einem Ballspiel besser kennengelernt und bei den Improspielen als grössere Gruppe die Bühne bespielt. Es war wie immer eine grosse Freude. Falls Du den Termin verpasst hast, kannst Du Dich trotzdem gerne bei uns per E-Mail oder Instagram melden, damit wir Dich zu einer anderen Gelegenheit kennenlernen können.",
+            image: schnupperprobe2026,
+        },
+        {
+            title: 'Das wars mit: "Auf einer Skala von 1 bis 10".',
+            subtitle:
+                "Nach einem erfolgreichen Aufführungswochenende mit über 100 Zuschauern sind wir bereits in den Vorbereitungen für die nächste Produktion.",
+            date: "8. November 2026",
+            description:
+                "Das waren tolle Aufführungen! Während 70 Minuten wurden witzige Szenen aus den Leben von Patienten und Pflegekräften gezeigt. Eine tanzende Pflegerin, viele überforderte Ärzte und eine Massenpanik im Wartezimmer später verbeugten sich die acht Schauspieler bei Applaus auf der Bühne. Wir durften über 100 Zuschauer begrüßen. Vielen Dank an alle Helfer, Zuschauer, Schauspieler und Unterstützer, die unsere Leidenschaft möglich machen! Wir freuen uns schon darauf, euch bei der nächsten Produktion im Frühling 2027 wieder zu sehen.",
+            image: aesvebz_end,
+        },
         {
             title: "Neue Schnupperproben stehen an!",
             subtitle:
                 "Am Freitag 13. November 2026 um 20:15 Uhr in der Turnhalle in Lauffohr (Brugg).",
             date: "1. November 2026",
             description:
-                "Hiermit laden wir Dich herzlich dazu ein, an unseren nächsten Schnupperproben teilzunehmen! Wenn du das erste Mal oder wieder auf der Bühne stehen möchtest, oder im Hintergrund an einer Produktion mitwirken willst, komm gerne zu unserer nächsten Schnupperprobe vorbei. Am Freitag 13. November 2026 um 20:15 Uhr in der Turnhalle in Lauffohr (Brugg) werden wir uns bei Improtheaterspielen kennenlernen. Bei Fragen oder zur Anmeldung kannst du uns gerne per E-Mail bei vorstand@bruggetrolle.ch melden. Wir freuen uns auf dich!",
+                "Hiermit laden wir Dich herzlich dazu ein, an unseren nächsten Schnupperproben teilzunehmen! Wenn Du das erste Mal oder wieder auf der Bühne stehen möchtest, oder im Hintergrund an einer Produktion mitwirken willst, komm gerne zu unserer nächsten Schnupperprobe vorbei. Am Freitag 13. November 2026 um 20:15 Uhr in der Turnhalle in Lauffohr (Brugg) werden wir uns bei Improtheaterspielen kennenlernen. Bei Fragen oder zur Anmeldung kannst Du Dich gerne per E-Mail bei vorstand@bruggetrolle.ch melden. Wir freuen uns auf Dich!",
             image: Impro2,
             buttonText: "Melde dich hier an!",
             buttonHref: "https://www.bruggetrolle.ch/contact",
@@ -39,10 +60,6 @@
             description:
                 "Ein selbstgeschriebenes Stück über das schweizer Gesundheitssystem basierend auf echten Erfahrungen von chronisch kranken Patienten, die alle nur wollen, dass ihnen geholfen wird. In diversen Kurzszenen und Sketches wird auf humorvolle Art und Weise gezeigt, was im Gesundheitssystem alles schieflaufen kann. Von mühsamen Patienten über überfordertes Pflegepersonal bis hin zu inkompetenten oder gar übergriffigen Ärzten ist alles dabei. Mit diesem neuen Stück startet der Theaterverein Brugetrolle diesen Herbst die neue Produktionsreihe «Bruggetrolle Labor», welche experimentelle Stücke von einer Dauer von circa einer Stunde auf die Bühne bringen wird und ohne den massiven Aufwand einer vollen Produktion unsere Theaterlust stillen kann. Der Eintritt ist frei, wir freuen uns aber über Spenden in unserer Kollekte und Ihre Konsumation an unserer Bar, um zukünftige Produktionen zu ermöglichen. Vor und nach der Aufführung haben wir einen Kuchen- und Getränkeverkauf. Die Aufführungen finden am Samstag 7. November um 19 Uhr, Türöffnung 18:30 und am Sonntag 8. November um 17 Uhr, Türöffnung 16:30 in der Turnhalle Au in Lauffohr nahe Brugg statt. Wir freuen uns darauf, euch bei unseren Vorstellungen begrüßen zu dürfen!",
             image: SkalaPlakat,
-            buttonText: "Hier Tickets reservieren!",
-            buttonHref:
-                "https://eventfrog.ch/de/p/gruppen/auf-einer-skala-von-1-bis-10-7502727715746787486.html",
-            featured: true,
         },
         {
             title: "Wir stellen vor: Bruggetrolle Labor",

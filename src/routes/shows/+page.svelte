@@ -6,9 +6,18 @@
 
     import Ibfdd_plakat from "$lib/assets/highlights/Ibfdd_plakat.jpg";
     import Kvu_plakat from "$lib/assets/highlights/Kvu_plakat.jpg";
+    import SkalaPlakat from "$lib/assets/highlights/skalaPlakat.jpg";
     import SommernachtCast from "$lib/assets/highlights/SommernachtCast.jpg";
 
     const items = [
+        {
+            title: "Auf einer Skala von 1 bis 10",
+            subtitle: "Kleinere Produktion für Bruggetrolle Labor.",
+            date: "7.-8. November 2026",
+            description:
+                "Ein selbstgeschriebenes Stück über das schweizer Gesundheitssystem basierend auf echten Erfahrungen von chronisch kranken Patienten, die alle nur wollen, dass ihnen geholfen wird. In diversen Kurzszenen und Sketches wird auf humorvolle Art und Weise gezeigt, was im Gesundheitssystem alles schieflaufen kann. Von mühsamen Patienten über überfordertes Pflegepersonal bis hin zu inkompetenten oder gar übergriffigen Ärzten war alles dabei. Mit diesem Stück hat der Theaterverein Bruggetrolle im Herbst die neue Produktionsreihe «Bruggetrolle Labor» gestartet, welche experimentelle Stücke von einer Dauer von circa einer Stunde auf die Bühne bringt. Wir durften über 100 Zuschauer begrüssen und haben uns sehr über das positive Feedback gefreut.",
+            image: SkalaPlakat,
+        },
         {
             title: "(K)einer von uns.",
             subtitle: "Die erste Produktion als Verein.",
@@ -37,10 +46,10 @@
 </script>
 
 <BaseWrapper>
-    <h1 class="title is-1">Highlights</h1>
+    <h1 class="title is-1">Aufführungen</h1>
 
     <p class="subtitle is-3">
-        Hier siehst du Highlights von unseren vergangenen Aufführungen und
+        Hier siehst Du eine Übersicht von unseren vergangenen Aufführungen und
         Events.
     </p>
 
